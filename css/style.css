@@ -1,3 +1,9 @@
 body {
     background-color: bisque;
 }
+
+footer {
+    background-color: #846969;
+    padding: 20px;
+    text-align: center;
+}
